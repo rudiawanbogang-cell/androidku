@@ -5,3 +5,4 @@ dependencyResolutionManagement {
 }
 rootProject.name = "GameSholatRealLife"
 include(":app")
+
